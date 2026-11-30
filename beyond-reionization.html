@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond Reionization | Christopher Cain</title>
+  <meta name="description" content="Research beyond reionization: cosmologically coupled black holes, quasars and galaxies in the early universe, 21 cm instrumentation, and Type Ia supernovae.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Menu bar (same on every page; edit all four files if you change it) ===== -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#talks">Talks &amp; News</a></li>
+      <li><a href="files/CV.pdf">My CV</a></li>
+    </ul>
+  </nav>
+
+  <header class="banner dark banner-beyond">
+    <div class="container">
+      <h1>Beyond Reionization</h1>
+    </div>
+  </header>
+
+  <main class="bg-beyond">
+
+    <!-- Sections are ordered newest-first, by the most recent paper in each. -->
+
+    <section id="black-holes">
+      <div class="container">
+        <h1>Cosmologically Coupled Black Holes</h1>
+        <img class="student-photo" src="images/kevin-croker.jpg" alt="Kevin Croker">
+        <p>Some solutions of general relativity predict that black holes are coupled to the expansion of the universe, so that their masses grow in proportion to a<sup>&kappa;</sup>, where a is the cosmological scale factor, independently of accretion or mergers. If &kappa; &approx; 3, a population of such cosmologically coupled black holes (CCBHs) could contribute to the accelerating expansion of the universe, and recent results from DESI have renewed interest in this possibility. With Kevin Croker (Arizona State University) and collaborators, I have worked on two papers on the theory of CCBHs and on how to test it.</p>
+        <p>Known CCBH models grow too slowly to drive the accelerating expansion. In <a href="https://arxiv.org/abs/2609.38303">Croker+26a</a>, led by Kevin Croker, we constructed a solution in linearized general relativity whose mass grows as a<sup>&kappa;</sup>, and showed that the growth is physical rather than an artifact of the coordinates. A cloud of "energized vacuum" emerges when &kappa; = 3, complementing the a<sup>3</sup> growth predicted elsewhere for black holes with energized vacuum interiors. This solution is a first step towards exact solutions with &kappa; &approx; 3, and makes it possible to test them with binary pulsars. Joshua Cohon, an ASU undergraduate I advised, is also a co-author of this work.</p>
+        <figure class="left" style="clear: left;">
+          <a href="images/ccbh_kappa_full_croker26b.png"><img src="images/ccbh_kappa_full_croker26b.png" alt="Probability distribution of the cosmological coupling strength kappa inferred from timing a black hole-pulsar binary"></a>
+          <figcaption><a href="https://arxiv.org/abs/2611.24949">Croker+26b</a></figcaption>
+        </figure>
+        <p>In <a href="https://arxiv.org/abs/2611.24949">Croker+26b</a>, we showed how to measure &kappa; directly from the timing of a binary system containing a black hole and a pulsar. If the black hole's mass grows, the binary's orbital period changes in a way that can be measured over decades of pulsar timing, rather than inferred from populations of black holes across billions of years. Taking the difference between the observed rates of change of the orbital and spin periods removes all kinematic effects, leaving only the pulsar's intrinsic spin-down as an unknown. We applied this to the candidate black hole-pulsar binary J0514-4002E in a globular cluster. Assuming no intrinsic spin-down gives a robust upper limit of &kappa; &le; 3.95 at 95% confidence. Estimating the spin-down from similar millisecond pulsars gives &kappa; = 0.82 &plusmn; 1.67 (green histogram in the image on the left). The gray regions are excluded by causality, the purple region is excluded at 95% confidence, and the dashed line marks &kappa; = 3. With continued timing, &kappa; = 3 could be detected or excluded for this system at 3&sigma; by 2031 and at 5&sigma; by 2036.</p>
+      </div>
+    </section>
+
+    <section id="early-quasars-galaxies">
+      <div class="container">
+        <h1>Quasars and Galaxies in the Early Universe</h1>
+        <img class="student-photo" src="images/yongda-zhu.jpg" alt="Yongda Zhu">
+        <p>Luminous quasars and the galaxies around them offer a window into how the first massive black holes and galaxies grew, and how they shaped their surroundings. Alongside our work on reionization, Yongda Zhu and I have collaborated on several studies of quasar environments near the end of reionization using ALMA and JWST. I have also contributed to work on the stellar populations of the earliest galaxies found by JWST.</p>
+        <p>In <a href="https://arxiv.org/abs/2411.06698">Zhu+24b</a>, led by Yongda Zhu, we reported the discovery of a unique system at z = 5.63: the bright quasar J1133+1603 and a compact, dust-obscured star-forming galaxy (J1133c) about 10 proper kpc away. ALMA observations, shown in the image below, revealed a bridge of [C II] emission connecting the two (panel c), indicating that they are interacting. The companion has unusually bright and broad [C II] emission (panel f), five times more luminous than the quasar's, implying a star formation rate of about 1000 solar masses per year. This pair suggests that galaxy interactions can trigger starbursts and quasar activity at the same time, driving rapid evolution in the early universe.</p>
+        <figure class="wide">
+          <a href="images/cii_bridge_full_zhu24b.png"><img src="images/cii_bridge_full_zhu24b.png" alt="ALMA continuum and [C II] maps of a quasar and a dusty star-forming galaxy at z = 5.63 linked by a [C II] bridge, with their [C II] spectra"></a>
+          <figcaption><a href="https://arxiv.org/abs/2411.06698">Zhu+24b</a></figcaption>
+        </figure>
+        <p>In <a href="https://arxiv.org/abs/2504.02305">Zhu+26a</a>, we looked for a link between the powerful nuclear winds seen as broad absorption lines (BALs) in some quasar spectra and outflows of cold gas on galactic scales. We stacked the ALMA [C II] emission of 5 BAL and 11 non-BAL quasars at z ~ 5.5. The BAL stack shows a possible broad, blueshifted component, absent in the non-BAL stack, which would suggest that between a few percent and a quarter of the nuclear wind energy is transferred to cold gas on kiloparsec scales. The feature weakens to a hint when we use a more conservative sample, so larger samples are needed to confirm it.</p>
+        <figure class="left" style="clear: left;">
+          <a href="images/oiii_suppression_zhu25.png"><img src="images/oiii_suppression_zhu25.png" alt="Ratio of [O III] to UV luminosity of galaxies versus distance from the quasar J0100+2802"></a>
+          <figcaption><a href="https://arxiv.org/abs/2509.00153">Zhu+25</a></figcaption>
+        </figure>
+        <p>In <a href="https://arxiv.org/abs/2509.00153">Zhu+25</a>, we used JWST/NIRCam slitless spectroscopy from the SAPPHIRES and EIGER programs to study galaxies around J0100+2802, the most UV-luminous quasar known at z = 6.3. The image on the left shows the ratio of [O III] to UV luminosity for galaxies near the quasar's redshift as a function of their transverse distance from it (red points, with binned values as orange squares and the median trend as the black line). The ratio, which traces very recent star formation, declines toward the quasar within about 7 co-moving Mpc, and follows the predicted photo-ionization rate of the quasar's radiation (dash-dotted curve). This suggests that the quasar's radiation suppresses star formation in nearby galaxies. The size of the affected region implies a recent radiative episode lasting about 3 Myr, too short for photo-heating to dominate, so the suppression is more naturally explained by the destruction of molecular hydrogen.</p>
+        <p style="clear: left;">Early JWST observations found galaxies at z &gt; 8 whose inferred stellar masses seemed difficult to reconcile with the standard cosmological model. However, these masses were estimated with stellar population models calibrated to the local universe. In <a href="https://arxiv.org/abs/2611.01595">Bowling+26</a>, led by Gibson Bowling, we introduced a library of stellar population models with a temperature-dependent initial mass function, implemented in the public code CIGALE and designed for galaxies at cosmic dawn. These models predict stellar masses 0.3-0.5 dex lower than similar fits with locally calibrated models, and nearly 2 dex lower than some earlier estimates. The image below compares the cumulative stellar mass densities implied by earlier fits (black) and our fits (red) to the maximum allowed by the abundance of dark matter halos, for star formation efficiencies of 10% (dashed), 32% (dash-dotted), and 100% (solid). The hatched regions are physically impossible. With our models, the stellar masses of these galaxies are no longer in tension with standard cosmology.</p>
+        <figure class="wide">
+          <a href="images/stellar_mass_density_bowling26.png"><img src="images/stellar_mass_density_bowling26.png" alt="Cumulative stellar mass densities of early JWST galaxies compared to limits from the halo mass function"></a>
+          <figcaption><a href="https://arxiv.org/abs/2611.01595">Bowling+26</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="21cm-instrumentation">
+      <div class="container">
+        <h1>21 cm Instrumentation</h1>
+        <p>Detecting the faint 21 cm signal from cosmic dawn and reionization requires exquisite control over instrumental calibration and systematics, and a way to validate analysis techniques on realistic simulated data. Through the Hydrogen Epoch of Reionization Array (<a href="https://arxiv.org/abs/2401.04304">HERA</a>) collaboration, I contributed to two papers on simulating and cleaning the data of large 21 cm radio arrays.</p>
+        <figure class="left" style="clear: left;">
+          <a href="images/matvis_eor_ps_kittiwisit25.png"><img src="images/matvis_eor_ps_kittiwisit25.png" alt="21 cm power spectrum at z = 10.37 recovered from matvis simulations compared to the expected power spectrum"></a>
+          <figcaption><a href="https://arxiv.org/abs/2312.09763">Kittiwisit+25</a></figcaption>
+        </figure>
+        <p>Simulating the data of arrays like HERA is computationally demanding: one must model a detailed sky and instrument across hundreds of frequency channels, thousands of time samples, and tens of thousands of baselines. In <a href="https://arxiv.org/abs/2312.09763">Kittiwisit+25</a>, we presented matvis, a fast, publicly available, matrix-based simulator of interferometric visibilities. It combines interpolation of the antenna beams, fast approximate coordinate transforms, and a vectorized outer product that expands per-antenna quantities into per-baseline visibilities. We validated matvis against a high-precision reference simulator. The image on the left shows one such test: the 21 cm power spectrum at z = 10.37 measured from matvis simulations of a reionization signal (black points, averaged over baselines, with individual baselines in gray) agrees with the expected power spectrum (blue line) to within the estimated cosmic variance (red dotted lines in the bottom panel).</p>
+        <p>Reflections and spurious coupling between antennas are among the most important systematics in 21 cm data. In <a href="https://arxiv.org/abs/2312.03697">Murphy+24</a>, we used a Hamiltonian Monte Carlo sampler to model and remove these systematics in simulated HERA data, with full statistical uncertainties on both the systematics and the recovered signal - an important ingredient for robust upper limits on the 21 cm power spectrum. The method mitigates the systematics down to the noise level, performs similarly to the existing filtering and fitting techniques in the HERA pipeline, and does not significantly attenuate the underlying signal.</p>
+      </div>
+    </section>
+
+    <section id="supernovae">
+      <div class="container">
+        <h1>Type Ia Supernovae</h1>
+        <figure class="left" style="clear: left;">
+          <a href="images/sn2012fr_finder_contreras18.png"><img src="images/sn2012fr_finder_contreras18.png" alt="Color image of the galaxy NGC 1365 with an arrow marking the Type Ia supernova SN 2012fr"></a>
+          <figcaption><a href="https://arxiv.org/abs/1803.10095">Contreras+18</a></figcaption>
+        </figure>
+        <p>As an undergraduate, I worked on SN 2012fr, a Type Ia supernova that exploded in the galaxy NGC 1365 in the Fornax cluster (yellow arrow in the image on the left). It was first observed within a day of its explosion, and its host galaxy has a direct Cepheid distance measurement, making it a valuable object for studying both the physics of Type Ia supernovae and their use as distance indicators. In <a href="https://arxiv.org/abs/1803.10095">Contreras+18</a>, we presented its ultraviolet, optical, and near-infrared light curves from 12 days before to 140 days after peak brightness. We found that it exploded less than 22 hours before its first detection, took 16.5 days to reach peak bolometric luminosity, suffered little dust reddening, and synthesized about 0.6 solar masses of nickel-56.</p>
+        <p>Despite its normal luminosity, SN 2012fr showed unusual spectra: its silicon features place it in a combination of spectral subtypes shared by fewer than 10% of Type Ia supernovae, similar in many ways to the peculiar SN 2000cx. In <a href="https://arxiv.org/abs/1810.01149">Cain+18</a>, we modeled its spectral evolution with the radiative transfer codes SYNOW and PHOENIX to understand this behavior. We found that its unusual silicon features likely come from a shell-like density enhancement in the outer ejecta, and that its atypical calcium features are related to them.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="affil">
+        <p class="name">CHRISTOPHER CAIN</p>
+        <p>Senior Postdoctoral Fellow</p>
+        <p>Kavli Institute for Cosmology</p>
+        <p>University of Cambridge</p>
+      </div>
+      <div>
+        <p>Email: <a href="mailto:clc218@cam.ac.uk">clc218@cam.ac.uk</a></p>
+        <p>Address: Kavli Institute for Cosmology, Madingley Road, Cambridge CB3 0HA, UK</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
