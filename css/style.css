@@ -177,9 +177,20 @@ section::after { content: ""; display: table; clear: both; }  /* contain floated
 }
 .banner-students h1 { padding-left: 118px; }
 .banner-beyond {
+  position: relative;
   min-height: 388px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("../images/hera_panorama.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/banner-beyond-ngc1365.jpg");
 }
+.banner-credit {
+  position: absolute;
+  right: 12px;
+  bottom: 6px;
+  margin: 0;
+  font-size: 0.75rem;
+  font-style: italic;
+  color: #ddd;
+}
+.banner-credit a { color: #ddd; }
 .banner-beyond h1 { padding-left: 118px; }
 
 /* Student-led projects: who led the work, and (optionally) their photo */

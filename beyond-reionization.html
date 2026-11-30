@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beyond Reionization | Christopher Cain</title>
-  <meta name="description" content="Research beyond reionization: cosmologically coupled black holes, quasars and galaxies in the early universe, 21 cm instrumentation, and Type Ia supernovae.">
+  <meta name="description" content="Research beyond reionization: cosmologically coupled black holes, quasars and galaxies in the early universe, and Type Ia supernovae.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
@@ -27,6 +27,7 @@
     <div class="container">
       <h1>Beyond Reionization</h1>
     </div>
+    <p class="banner-credit">NGC 1365, host of SN 2012fr. Image: <a href="https://www.eso.org/public/images/eso1038a/">ESO/P. Grosb&oslash;l</a></p>
   </header>
 
   <main class="bg-beyond">
@@ -69,19 +70,6 @@
           <a href="images/stellar_mass_density_bowling26.png"><img src="images/stellar_mass_density_bowling26.png" alt="Cumulative stellar mass densities of early JWST galaxies compared to limits from the halo mass function"></a>
           <figcaption><a href="https://arxiv.org/abs/2611.01595">Bowling+26</a></figcaption>
         </figure>
-      </div>
-    </section>
-
-    <section id="21cm-instrumentation">
-      <div class="container">
-        <h1>21 cm Instrumentation</h1>
-        <p>Detecting the faint 21 cm signal from cosmic dawn and reionization requires exquisite control over instrumental calibration and systematics, and a way to validate analysis techniques on realistic simulated data. Through the Hydrogen Epoch of Reionization Array (<a href="https://arxiv.org/abs/2401.04304">HERA</a>) collaboration, I contributed to two papers on simulating and cleaning the data of large 21 cm radio arrays.</p>
-        <figure class="left" style="clear: left;">
-          <a href="images/matvis_eor_ps_kittiwisit25.png"><img src="images/matvis_eor_ps_kittiwisit25.png" alt="21 cm power spectrum at z = 10.37 recovered from matvis simulations compared to the expected power spectrum"></a>
-          <figcaption><a href="https://arxiv.org/abs/2312.09763">Kittiwisit+25</a></figcaption>
-        </figure>
-        <p>Simulating the data of arrays like HERA is computationally demanding: one must model a detailed sky and instrument across hundreds of frequency channels, thousands of time samples, and tens of thousands of baselines. In <a href="https://arxiv.org/abs/2312.09763">Kittiwisit+25</a>, we presented matvis, a fast, publicly available, matrix-based simulator of interferometric visibilities. It combines interpolation of the antenna beams, fast approximate coordinate transforms, and a vectorized outer product that expands per-antenna quantities into per-baseline visibilities. We validated matvis against a high-precision reference simulator. The image on the left shows one such test: the 21 cm power spectrum at z = 10.37 measured from matvis simulations of a reionization signal (black points, averaged over baselines, with individual baselines in gray) agrees with the expected power spectrum (blue line) to within the estimated cosmic variance (red dotted lines in the bottom panel).</p>
-        <p>Reflections and spurious coupling between antennas are among the most important systematics in 21 cm data. In <a href="https://arxiv.org/abs/2312.03697">Murphy+24</a>, we used a Hamiltonian Monte Carlo sampler to model and remove these systematics in simulated HERA data, with full statistical uncertainties on both the systematics and the recovered signal - an important ingredient for robust upper limits on the 21 cm power spectrum. The method mitigates the systematics down to the noise level, performs similarly to the existing filtering and fitting techniques in the HERA pipeline, and does not significantly attenuate the underlying signal.</p>
       </div>
     </section>
 
