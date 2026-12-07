@@ -193,9 +193,11 @@ section::after { content: ""; display: table; clear: both; }  /* contain floated
 .banner-credit a { color: #ddd; }
 .banner-beyond h1 { padding-left: 118px; }
 
-/* Student-led projects: who led the work, and (optionally) their photo */
+/* Student-led projects: who led the work, and (optionally) their photo with their name underneath */
 .student-note { font-style: italic; }
-.student-photo { float: right; width: 160px; margin: 0 0 12px 24px; border-radius: 4px; }
+.student-photo { float: right; width: 160px; margin: 0 0 12px 24px; }
+.student-photo img { display: block; width: 100%; border-radius: 4px; }
+.student-photo figcaption { text-align: center; font-size: 0.85rem; line-height: 1.25; margin-top: 4px; }
 
 /* ---------- Section background colors ---------- */
 .bg-about    { background: var(--about-bg); }
