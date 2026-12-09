@@ -36,15 +36,76 @@
 
     <section>
       <div class="container">
-        <p class="construction-note">This page is under construction. Check back soon!</p>
-        <p>This page will collect movies and animations of the simulations behind my research, to complement the descriptions and figures on the research pages. Planned content includes:</p>
+        <p class="construction-note">This page is under construction. More movies are on the way!</p>
+        <p>This page collects movies and animations of the simulations behind my research, to complement the descriptions and figures on the research pages. Click on a movie to play it.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h1>Reionization with FlexRT</h1>
+        <p>These movies show a simulation of reionization run with our radiative transfer code FlexRT (<a href="https://arxiv.org/abs/2409.04521">Cain+24</a>), in a box 200 cMpc/h across, for the "late start, late end" reionization model of <a href="https://arxiv.org/abs/2409.02989">Cain+24</a> (see <a href="flexrt.html">Simulating Reionization with Flexible Radiative Transfer</a>).</p>
+        <figure class="vis-movie">
+          <video controls loop muted playsinline preload="none" poster="images/posters/flexrt_cube_intro.jpg" aria-label="Rotating cube of a FlexRT reionization simulation, switching between the gas density, ionized fraction, photoionization rate, temperature, and mean free path as reionization proceeds">
+            <source src="videos/flexrt_cube_intro.mp4" type="video/mp4">
+          </video>
+          <figcaption>The simulation box from z = 14 to z = 4.8, with one corner cut away to show the inside. Ionized bubbles (white) appear around the first galaxies, grow, and merge until the whole box is ionized. Along the way, the movie switches between the ionized fraction, the hydrogen photoionization rate, the gas temperature, and the mean free path of ionizing photons.</figcaption>
+        </figure>
+        <figure class="vis-movie">
+          <video controls loop muted playsinline preload="none" poster="images/posters/flexrt_lightcone.jpg" aria-label="Light cone through a FlexRT reionization simulation, revealed from redshift 12 to redshift 4.8">
+            <source src="videos/flexrt_lightcone.mp4" type="video/mp4">
+          </video>
+          <figcaption>The same simulation viewed as a light cone: a slice along the line of sight in which each column shows the universe at the redshift from which light would reach us. From left to right, the universe gets older and the ionized regions grow and merge. Note the hot gas (yellow) in recently ionized regions, and the last neutral islands (dark patches) that survive below z = 6.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h1>The IGM on Small Scales</h1>
+        <p>These movies show high-resolution radiation-hydrodynamics simulations of how intergalactic gas responds to being heated by reionization (see <a href="igm-small-scales.html">The IGM on Small Scales</a>).</p>
+        <figure class="vis-movie">
+          <video controls loop muted playsinline preload="none" poster="images/posters/saguaro_2mpc_density_temperature.jpg" aria-label="Gas density and temperature in a 2 Mpc/h SAGUARO simulation from redshift 7 to 4">
+            <source src="videos/saguaro_2mpc_density_temperature.mp4" type="video/mp4">
+          </video>
+          <figcaption>Gas density (left) and temperature (right) in a SAGUARO simulation 2 Mpc/h across (<a href="https://arxiv.org/abs/2603.25788">Cain+26a</a>). After an ionization front passes through, the heated gas expands out of the small dark matter halos and filaments, smoothing out the small-scale structure of the IGM.</figcaption>
+        </figure>
+        <figure class="vis-movie narrow">
+          <video controls loop muted playsinline preload="none" poster="images/posters/saguaro_025mpc_temperature.jpg" aria-label="Gas temperature in a 0.25 Mpc/h simulation, showing turbulence after reionization">
+            <source src="videos/saguaro_025mpc_temperature.mp4" type="video/mp4">
+          </video>
+          <figcaption>Gas temperature in a simulation 0.25 Mpc/h across, with a resolution of 122 pc/h (<a href="https://arxiv.org/abs/2504.21082">Cain+25b</a>). The ionization front heats the cold gas to tens of thousands of degrees, and the mixing of hot and cold gas then drives turbulence that fills much of the volume.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h1>Extra Small-Scale Power: CDM vs. a Blue Tilt</h1>
+        <p>Some models of the early universe, such as certain inflation scenarios, axion dark matter, and primordial magnetic fields, predict more power in the matter distribution on very small scales than the standard Cold Dark Matter (CDM) model. These movies compare the same 500 kpc/h region in two radiation-hydrodynamics simulations, one with standard CDM initial conditions (left) and one with a "Blue Tilt" that adds extra power on scales smaller than about 0.1 Mpc/h (right). Both start from the same initial phases and are reionized at z = 7.</p>
+        <figure class="vis-movie">
+          <video controls loop muted playsinline preload="none" poster="images/posters/cdm_vs_bluetilt_zoom_density.jpg" aria-label="Gas density in the same region of a CDM and a Blue Tilt simulation, from before reionization at redshift 7.2 to redshift 4">
+            <source src="videos/cdm_vs_bluetilt_zoom_density.mp4" type="video/mp4">
+          </video>
+          <figcaption>Gas density from just before reionization (z = 7.2) to z = 4. Before reionization, the Blue Tilt universe holds many more small, dense clumps of gas (mini-halos) than CDM. After reionization heats the gas, the pressure of the gas smooths out much of this extra structure.</figcaption>
+        </figure>
+        <figure class="vis-movie">
+          <video controls loop muted playsinline preload="none" poster="images/posters/cdm_vs_bluetilt_zoom_temperature.jpg" aria-label="Gas temperature in the same region of a CDM and a Blue Tilt simulation, from before reionization at redshift 7.2 to redshift 4">
+            <source src="videos/cdm_vs_bluetilt_zoom_temperature.mp4" type="video/mp4">
+          </video>
+          <figcaption>Gas temperature in the same region. The panels are dark before reionization, when the gas is cold, and fill in when reionization heats it to tens of thousands of degrees. The extra small-scale structure in the Blue Tilt universe leaves a more fragmented temperature pattern.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h1>Coming Soon</h1>
         <ul class="vis-list">
-          <li><strong>Reionization with FlexRT.</strong> Ionized bubbles growing and merging in a large-volume simulation of reionization, together with the ionizing background, the gas temperature, and the mean free path of ionizing photons (see <a href="flexrt.html">Simulating Reionization with Flexible Radiative Transfer</a>).</li>
-          <li><strong>The IGM on small scales.</strong> High-resolution SAGUARO simulations showing how gas heats, expands, and becomes turbulent after an ionization front passes through it (see <a href="igm-small-scales.html">The IGM on Small Scales</a>).</li>
           <li><strong>From simulations to observations.</strong> A trip along a quasar sightline through a simulated universe, showing how the Lyman alpha forest spectrum we observe is built up (see <a href="interpreting-observations.html">Interpreting Observations</a>).</li>
           <li><strong>Videos.</strong> Short narrated explainers of my research and recent papers.</li>
         </ul>
-        <p>The banner image above is a preview: it shows slices through a FlexRT simulation of reionization at its midpoint, when half of the hydrogen in the universe is ionized. From left to right, the panels show the ionized fraction, the hydrogen photoionization rate, the gas temperature, and the mean free path of ionizing photons.</p>
+        <p>The banner image at the top of this page shows slices through the FlexRT simulation above at reionization's midpoint, when half of the hydrogen in the universe is ionized. From left to right, the panels show the ionized fraction, the hydrogen photoionization rate, the gas temperature, and the mean free path of ionizing photons.</p>
       </div>
     </section>
 

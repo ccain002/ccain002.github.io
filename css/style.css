@@ -207,6 +207,10 @@ section::after { content: ""; display: table; clear: both; }  /* contain floated
   padding: 4px 0 4px 14px;
 }
 .vis-list li { margin-bottom: 0.6em; }
+.vis-movie { margin: 1.4em auto 2em; }
+.vis-movie video { display: block; width: 100%; height: auto; background: #000; border-radius: 4px; }
+.vis-movie.narrow { max-width: 560px; }
+.vis-movie figcaption { margin-top: 0.5em; font-size: 0.95em; line-height: 1.4; text-align: left; }
 
 /* Student-led projects: who led the work, and (optionally) their photo with their name underneath */
 .student-note { font-style: italic; }
